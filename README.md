@@ -156,3 +156,9 @@ npm run preview
 
 ### Vercel (실시간 프록시 포함)
 - GitHub 저장소를 Vercel에 연결하면 Vite 설정과 `api/school-proxy.ts` 서버리스 함수가 별도 설정 없이 즉시 활성화됩니다.
+
+---
+
+## 라이선스
+
+이 프로젝트는 [MIT License](./LICENSE)에 따라 배포됩니다.
